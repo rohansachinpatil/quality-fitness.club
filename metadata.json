@@ -1,0 +1,6 @@
+{
+  "name": "Quality Fitness Club - QFC Pune",
+  "description": "Official website for Quality Fitness Club (QFC) in Kasba Peth, Pune. Certified trainers, modern equipment, steam room, Zumba, Yoga, personal training, and 272+ 5-star reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
